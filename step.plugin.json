@@ -1,0 +1,8 @@
+{
+  "id": "step-review",
+  "name": "Step Review",
+  "description": "One-command code review inside Step Code: Step 5 scans your diff or files for bugs, security issues and risky patterns, ranks findings by severity, and suggests concrete fixes.",
+  "version": "0.1.0",
+  "skills": ["skills"],
+  "commands": ["commands"]
+}
